@@ -1,0 +1,91 @@
+[
+  {
+    "ContainingType": "CustomerRequestManagement.Api.Controllers.CustomerRequestsController",
+    "Method": "Create",
+    "RelativePath": "api/customer-requests",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "CustomerRequestManagement.Application.CustomerRequests.Commands.CreateCustomerRequest.CreateCustomerRequestCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CustomerRequestManagement.Api.Controllers.CustomerRequestsController",
+    "Method": "GetAll",
+    "RelativePath": "api/customer-requests",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CustomerRequestManagement.Api.Controllers.CustomerRequestsController",
+    "Method": "GetById",
+    "RelativePath": "api/customer-requests/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CustomerRequestManagement.Api.Controllers.CustomerRequestsController",
+    "Method": "UpdateStatus",
+    "RelativePath": "api/customer-requests/{id}/status",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "CustomerRequestManagement.Application.CustomerRequests.Commands.UpdateCustomerRequestStatus.UpdateCustomerRequestStatusCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CustomerRequestManagement.Api.Controllers.CustomerRequestsController",
+    "Method": "Search",
+    "RelativePath": "api/customer-requests/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "SearchTerm",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Status",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "RequestType",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
